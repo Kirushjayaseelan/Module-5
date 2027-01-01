@@ -21,9 +21,25 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
 
+class Demo:
+```
+  def __init__(self):
+    self.status = "Alive"
+    print(f"Status: {self.status}")
+
+  def __del__(self):
+    print("Object is being destroyed.")
+
+
+obj = Demo()
+del obj
+```
 ## 🧪 Output
-
+```
+Status: Alive
+Object is being destroyed.
+```
 ## Result
 
+A Python program was implemented with a Demo class that initializes self.status to "Alive" and prints it inside __init__, prints a destruction message inside __del__, and triggers cleanup outside the class by creating an instance and deleting it with del.
