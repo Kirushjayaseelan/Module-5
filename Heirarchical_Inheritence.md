@@ -119,6 +119,6 @@ Age: 34
 Patient ID: PAT409
 Disease: Seasonal Flu
 ```
-#Result:
+## Result
 A Python program was implemented demonstrating hierarchical inheritance with Details as the base class providing name, age, getName(), and getAge(), and Employee and Patient as derived classes adding and displaying their respective role-specific details.
 
